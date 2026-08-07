@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <title>Diet Tracker | Food Maniac</title>
+    <link rel="icon" href="images/icon.png" type="image" sizes="16x16">
+</head>
+
+<body>
+    <section class="menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#background2">About us</a>
+        <a href="index.html#recipies">My Recipies</a>
+        <a href="tracker.html" class="active">Diet Tracker</a>
+    </section>
+
+    <section class="section">
+        <div class="tracker-heading">
+            <h1>My <span>Diet</span> Tracker</h1>
+            <p>Record everything you eat and watch how your diet goes on. Your log is saved
+                privately in this browser &mdash; no account needed.</p>
+        </div>
+
+        <div class="container tracker-layout">
+            <div class="tracker-card tracker-form-card">
+                <h2>Add a meal</h2>
+                <form id="meal-form">
+                    <label for="meal-date">Date</label>
+                    <input type="date" id="meal-date" required>
+
+                    <label for="meal-type">Meal</label>
+                    <select id="meal-type">
+                        <option>Breakfast</option>
+                        <option>Lunch</option>
+                        <option>Dinner</option>
+                        <option>Snack</option>
+                        <option>Drinks</option>
+                    </select>
+
+                    <label for="meal-desc">What did you eat?</label>
+                    <input type="text" id="meal-desc" placeholder="e.g. Grilled chicken salad with olive oil"
+                        maxlength="120" required>
+
+                    <div class="form-row">
+                        <div>
+                            <label for="meal-calories">Calories (kcal, optional)</label>
+                            <input type="number" id="meal-calories" min="0" max="10000" placeholder="e.g. 450">
+                        </div>
+                        <div>
+                            <label for="meal-water">Water (glasses)</label>
+                            <input type="number" id="meal-water" min="0" max="30" value="0">
+                        </div>
+                    </div>
+
+                    <label for="meal-mood">How did it go?</label>
+                    <select id="meal-mood">
+                        <option value="on-track">On track</option>
+                        <option value="okay">Okay-ish</option>
+                        <option value="slipped">Slipped a little</option>
+                    </select>
+
+                    <label for="meal-notes">Notes (optional)</label>
+                    <textarea id="meal-notes" rows="2" maxlength="300"
+                        placeholder="Cravings, portions, how you felt..."></textarea>
+
+                    <button type="submit" class="btn tracker-btn">Add to my log</button>
+                </form>
+            </div>
+
+            <div class="tracker-right">
+                <div class="tracker-stats">
+                    <div class="stat-card">
+                        <h2 id="stat-meals-today">0</h2>
+                        <p>Meals logged today</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2 id="stat-water-today">0</h2>
+                        <p>Glasses of water today</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2 id="stat-calories-today">0</h2>
+                        <p>Calories today (kcal)</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2 id="stat-streak">0</h2>
+                        <p>Day streak</p>
+                    </div>
+                    <div class="stat-card">
+                        <h2 id="stat-ontrack">0%</h2>
+                        <p>Meals on track (7 days)</p>
+                    </div>
+                </div>
+
+                <div class="tracker-card">
+                    <h2>Last 7 days</h2>
+                    <div id="week-chart" class="week-chart"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container tracker-log-wrap">
+            <div class="tracker-card tracker-log-card">
+                <div class="log-header">
+                    <h2>My food log</h2>
+                    <div class="log-actions">
+                        <button id="export-log" class="btn tracker-btn-secondary" type="button">Download log</button>
+                        <button id="clear-log" class="btn tracker-btn-secondary danger" type="button">Clear all</button>
+                    </div>
+                </div>
+                <p id="empty-log" class="empty-log">Nothing logged yet. Add your first meal above &mdash;
+                    small steps every day beat perfect days once in a while.</p>
+                <div id="log-list"></div>
+            </div>
+
+            <div class="tracker-card tips-card">
+                <h2>How is your diet going?</h2>
+                <p id="diet-feedback">Log a few meals and I will sum up how your diet is going here.</p>
+                <ul class="tips-list">
+                    <li>Log every meal and snack &mdash; honesty beats perfection.</li>
+                    <li>Aim for 8 glasses of water a day.</li>
+                    <li>Fill half your plate with vegetables.</li>
+                    <li>A &ldquo;slipped&rdquo; meal is data, not failure. Keep going.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h1><span class="gradient-text">Food</span> Maniac</h1>
+        <p>Eat healthy to live healthy. Live healthy to live happy.</p>
+    </footer>
+
+    <script src="js/tracker.js"></script>
+</body>
+
+</html>
