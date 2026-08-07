@@ -146,3 +146,307 @@ a{
     -moz-background-clip: text;
     -moz-text-fill-color: transparent;
   }
+
+/* ===== Diet Tracker ===== */
+.menu a.active{
+    color: #f55104;
+    border-bottom: 3px solid #f08e4c;
+}
+.tracker-heading{
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+}
+.tracker-heading h1{
+    margin-bottom: 10px;
+}
+.tracker-heading p{
+    color: #575757;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.tracker-layout{
+    align-items: stretch;
+    gap: 30px;
+}
+.tracker-card{
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 2px 18px rgba(0, 0, 0, 0.12);
+    padding: 30px;
+}
+.tracker-card h2{
+    font-family: 'Lobster Two', cursive;
+    color: #333;
+    font-size: 34px;
+    margin: 0 0 20px;
+}
+.tracker-form-card{
+    width: 42%;
+}
+.tracker-right{
+    width: 58%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+#meal-form label{
+    display: block;
+    font-weight: 500;
+    font-size: 14px;
+    color: #575757;
+    margin: 14px 0 6px;
+}
+#meal-form input,
+#meal-form select,
+#meal-form textarea{
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    color: #333;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+#meal-form input:focus,
+#meal-form select:focus,
+#meal-form textarea:focus{
+    border-color: #f08e4c;
+    box-shadow: 0 0 0 3px rgba(240, 142, 76, 0.2);
+}
+#meal-form .form-row{
+    display: flex;
+    gap: 15px;
+}
+#meal-form .form-row > div{
+    flex: 1;
+}
+#meal-form textarea{
+    resize: vertical;
+}
+.tracker-btn{
+    border: none;
+    cursor: pointer;
+    margin-top: 22px;
+    width: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+.tracker-btn-secondary{
+    background-image: none;
+    background-color: #fff;
+    color: #f55104;
+    border: 2px solid #f08e4c;
+    box-shadow: none;
+    padding: 10px 22px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+}
+.tracker-btn-secondary.danger{
+    color: #b3271e;
+    border-color: #e0a49e;
+}
+.tracker-stats{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.stat-card{
+    flex: 1 1 30%;
+    min-width: 140px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 2px 18px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    padding: 22px 10px;
+}
+.stat-card h2{
+    font-family: 'Lobster Two', cursive;
+    font-size: 42px;
+    margin: 0;
+    color: #f55104;
+}
+.stat-card p{
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: #575757;
+}
+.week-chart{
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    height: 170px;
+    padding-top: 10px;
+}
+.week-day{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    height: 100%;
+}
+.week-bar{
+    width: 70%;
+    max-width: 46px;
+    border-radius: 8px 8px 4px 4px;
+    background-image: linear-gradient(to top, #f08e4c, #f55104);
+    min-height: 4px;
+    position: relative;
+    transition: height 0.3s;
+}
+.week-bar span{
+    position: absolute;
+    top: -22px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 12px;
+    font-weight: 700;
+    color: #f55104;
+}
+.week-label{
+    margin-top: 8px;
+    font-size: 12px;
+    color: #575757;
+    font-weight: 500;
+}
+.tracker-log-wrap{
+    margin-top: 30px;
+    align-items: flex-start;
+    gap: 30px;
+}
+.tracker-log-card{
+    width: 68%;
+}
+.tips-card{
+    width: 32%;
+}
+.log-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.log-header h2{
+    margin: 0;
+}
+.log-actions{
+    display: flex;
+    gap: 10px;
+}
+.empty-log{
+    color: #888;
+    font-size: 15px;
+    line-height: 1.8;
+}
+.log-day{
+    margin-top: 25px;
+}
+.log-day-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid #f5e3d6;
+    padding-bottom: 8px;
+}
+.log-day-header h3{
+    margin: 0;
+    font-size: 20px;
+    color: #333;
+}
+.log-day-header span{
+    font-size: 13px;
+    color: #f55104;
+    font-weight: 700;
+}
+.log-entry{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 6px;
+    border-bottom: 1px solid #f3f3f3;
+}
+.log-entry .badge{
+    flex-shrink: 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    background-image: linear-gradient(to right, #f08e4c, #f55104);
+    border-radius: 20px;
+    padding: 5px 14px;
+    min-width: 70px;
+    text-align: center;
+}
+.log-entry .entry-body{
+    flex: 1;
+}
+.log-entry .entry-body p{
+    margin: 0;
+    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+}
+.log-entry .entry-meta{
+    font-size: 13px;
+    color: #888;
+    margin-top: 3px;
+}
+.entry-notes{
+    font-size: 13px;
+    color: #777;
+    font-style: italic;
+    margin-top: 3px;
+}
+.log-entry .delete-entry{
+    flex-shrink: 0;
+    border: none;
+    background: none;
+    color: #ccc;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 8px;
+    line-height: 1;
+}
+.log-entry .delete-entry:hover{
+    color: #b3271e;
+    background: #fdeceb;
+}
+.tips-card p{
+    color: #575757;
+    line-height: 1.8;
+}
+.tips-list{
+    padding-left: 20px;
+    color: #575757;
+    line-height: 2;
+}
+
+@media (max-width: 1250px){
+    .tracker-layout,
+    .tracker-log-wrap{
+        width: 94%;
+    }
+}
+@media (max-width: 900px){
+    .tracker-layout,
+    .tracker-log-wrap{
+        flex-direction: column;
+    }
+    .tracker-form-card,
+    .tracker-right,
+    .tracker-log-card,
+    .tips-card{
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .section h1{
+        font-size: 46px;
+    }
+}
